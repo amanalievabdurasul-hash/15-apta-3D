@@ -1,0 +1,6 @@
+{
+  "name": "ОПЕРАЦИЯЛЫҚ ЖҮЙЕЛЕР ӘЛЕМІ",
+  "description": "Linux, Windows, macOS және Android жүйелерінің интерактивті 3D технологиялық көрмесі",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
